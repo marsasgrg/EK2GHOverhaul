@@ -54,9 +54,9 @@ gh_title_lost = {
 				scope:title = {
 					ekgh_not_old_house = yes
 				}
-				is_morrowind_high_councilor = { CHARACTER = scope:previous_holder }
+				is_morrowind_high_councilor = { CHARACTER = this }
 			}
-			scope:previous_holder = { save_scope_as = dead_high_councilor }
+			save_scope_as = dead_high_councilor
 			scope:new_holder = {
 				trigger_event = {
 					id = ek_morrowind_hc.0011

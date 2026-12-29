@@ -207,7 +207,9 @@ visit_vineyard = { #visit amayan vineyards
 		trigger_event = ek_morrowind.0016
 	}
 
-	ai_will_do = 100
+	ai_will_do = {
+		value = 100
+	}
 	ai_check_interval_by_tier = {
 		barony = 0
 		county = 120
@@ -3222,7 +3224,7 @@ destroy_gcm_decision = {
 				highest_held_title_tier >= tier_empire
 			}
 		}
-		situation:grand_council ?= { exists = yes }
+		exists = situation:grand_council
 	}
 
 	is_valid = {
