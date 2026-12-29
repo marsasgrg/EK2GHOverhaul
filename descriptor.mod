@@ -4,7 +4,7 @@ tags={
 	"Gameplay"
 }
 name="EK2: Great Houses Overhaul"
-supported_version="1.21.2"
+supported_version="1.20.*"
 dependencies={
 	"Elder Kings 2"
 }
