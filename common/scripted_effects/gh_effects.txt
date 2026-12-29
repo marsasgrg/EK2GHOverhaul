@@ -1,0 +1,112 @@
+﻿gh_set_up_great_houses = {
+
+    # set council var 
+
+    situation:grand_council = {
+        add_to_variable_list = {
+            name = gh_list
+            target = title:k_redoran
+        }
+        add_to_variable_list = {
+            name = gh_list
+            target = title:k_telvanni
+        }
+        add_to_variable_list = {
+            name = gh_list
+            target = title:k_indoril
+        }
+        add_to_variable_list = {
+            name = gh_list
+            target = title:k_dres
+        }
+        # non-permanent houses
+        if = {
+            limit = {
+                game_start_date < 700.1.1
+            }
+            add_to_variable_list = {
+                name = gh_list
+                target = title:k_dagoth
+            }
+        }
+        if = {
+            limit = {
+                game_start_date < 4255.1.1 # red year +1 (?)
+            }
+            add_to_variable_list = {
+                name = gh_list
+                target = title:k_hlaalu
+            }
+        }
+        if = {
+            limit = {
+                game_start_date >= 4255.1.1 # red year +1 (?)
+            }
+            add_to_variable_list = {
+                name = gh_list
+                target = title:k_sadras
+            }
+        }
+    }
+
+    # set great house vars
+
+    title:k_redoran = {
+        set_variable = {
+            name = is_great_house
+            value = 1
+        }
+    }
+    title:k_telvanni = {
+        set_variable = {
+            name = is_great_house
+            value = 1
+        }
+    }
+    title:k_indoril = {
+        set_variable = {
+            name = is_great_house
+            value = 1
+        }
+    }
+    title:k_dres = {
+        set_variable = {
+            name = is_great_house
+            value = 1
+        }
+    }
+    #nonpermanent
+    if = {
+        limit = {
+            game_start_date < 700.1.1
+        }
+        title:k_dagoth = {
+            set_variable = {
+                name = is_great_house
+                value = 1
+            }
+        }
+    }
+    if = {
+        limit = {
+            game_start_date < 4255.1.1 # red year +1 (?)
+        }
+        title:k_hlaalu = {
+            set_variable = {
+                name = is_great_house
+                value = 1
+            }
+        }
+    }
+    if = {
+        limit = {
+            game_start_date >= 4255.1.1 # red year +1 (?)
+        }
+        title:k_sadras = {
+            set_variable = {
+                name = is_great_house
+                value = 0
+            }
+        }
+    }
+}

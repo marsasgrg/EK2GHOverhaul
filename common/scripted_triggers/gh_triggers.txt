@@ -1,0 +1,14 @@
+﻿ekgh_title_is_great_house = {
+    has_variable = is_great_house
+    var:is_great_house = 1
+}
+
+ekgh_character_is_councillor = {
+    any_held_title = {
+        ekgh_title_is_great_house = yes
+    }
+}
+
+ekgh_permitted_to_form_titles_even_as_hc = {
+    always = no
+}

@@ -1,0 +1,17 @@
+﻿# Supported scopes:
+#	root ( character )
+#		the ruler that might create a title 
+#	scope:title ( title )
+#		the title to create or not
+can_create_title = {
+    NOT = {
+        AND = {
+            scope:title = {
+                tier >= tier_kingdom
+                this != title:e_morrowind
+            }
+            ekgh_character_is_councillor = yes
+            ekgh_permitted_to_form_titles_even_as_hc = no
+        }        
+    }
+}
