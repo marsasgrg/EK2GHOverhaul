@@ -1,0 +1,81 @@
+﻿gcm_high_councilor_male = { #Lord High Councilor for leader of GCM
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	priority = 300
+	flag = flavourise_high_councilor
+
+	flavourization_rules = {
+		top_liege = no
+		spouse_takes_title = no
+		only_holder = yes
+	}
+}
+
+gcm_high_councilor_female = { #Lady High Councilor for leader of GCM
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	priority = 300
+	flag = flavourise_high_councilor
+
+	flavourization_rules = {
+		top_liege = no
+		spouse_takes_title = no
+		only_holder = yes
+	}
+}
+
+great_house_consort_master_male = { #Master
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	priority = 198
+    flag = councilor
+
+	flavourization_rules = {
+		top_liege = no
+	}
+}
+
+great_house_consort_master_female = { #Mistress
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	priority = 198
+    flag = councilor
+
+	flavourization_rules = {
+		top_liege = no
+	}
+}
+
+hlaalu_grandmaster_male = { #Grandmaster
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	priority = 199
+    flag = councilor
+	flavourization_rules = {
+		top_liege = no
+		spouse_takes_title = no
+	}
+}
+hlaalu_grandmaster_female = { #Grandmistress
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	priority = 199
+
+    flag = councilor
+	flavourization_rules = {
+		top_liege = no
+		spouse_takes_title = no
+	}
+}

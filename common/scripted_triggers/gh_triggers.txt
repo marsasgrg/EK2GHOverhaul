@@ -3,7 +3,8 @@
     var:is_great_house = 1
 }
 
-ekgh_character_is_councillor = {
+#OVERRIDE
+is_great_house_head = {
     any_held_title = {
         ekgh_title_is_great_house = yes
     }
@@ -11,4 +12,14 @@ ekgh_character_is_councillor = {
 
 ekgh_permitted_to_form_titles_even_as_hc = {
     always = no
+}
+
+ekgh_not_old_house = {
+    NOR = {
+        this = title:k_indoril
+        this = title:k_hlaalu
+        this = title:k_redoran
+        this = title:k_telvanni
+        this = title:k_dres
+    }
 }

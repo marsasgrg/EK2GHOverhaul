@@ -1,0 +1,31 @@
+﻿#overriden
+dunmeri_elective_succession_law = { #similar to Feudal Elective but with a Dunmeri twist for the Great Houses
+	law_group_type = title_succession_laws
+	index = 17
+
+	can_have = {
+		### EK EDIT: Not just Feudal gov
+		has_feudal_like_government = yes
+		highest_held_title_tier = tier_kingdom
+		culture = { has_cultural_parameter = dunmeri_elective_enabled } 
+	}
+	can_pass = {
+		can_change_title_law_trigger = yes
+	}
+
+	can_title_have = {
+		ekgh_title_is_great_house = yes
+	}
+	
+	succession = {
+		order_of_succession = election
+		election_type = dunmeri_elective
+	}
+	flag = elective_succession_law
+	revoke_cost = {
+		prestige = change_hre_title_succession_law_prestige_cost
+	}
+	pass_cost = {
+		prestige = change_title_succession_law_prestige_cost
+	}
+}

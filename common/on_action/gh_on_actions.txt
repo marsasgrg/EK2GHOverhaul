@@ -3,10 +3,82 @@
 		gh_setup_action
 	}
 }
-
+on_title_gain = {
+	on_actions = {
+		gh_title_gain
+	}
+}
+on_title_lost = {
+	on_actions = {
+		gh_title_lost
+	}
+}
+on_title_destroyed = {
+	on_actions = {
+		gh_title_destroyed
+	}
+}
 
 gh_setup_action = {
 	effect = {
 		gh_set_up_great_houses = yes
+	}
+}
+
+gh_title_gain = {
+	effect = {
+		if = {
+			limit = {
+				scope:title = {
+					ekgh_title_is_great_house = yes
+				}
+			}
+			set_variable = councilor
+		}
+	}
+}
+gh_title_lost = {
+	effect = {
+		if = {
+			limit = {
+				scope:title = {
+					ekgh_title_is_great_house = yes
+				}
+				
+				is_great_house_head = no
+			}
+			remove_variable = councilor
+		}
+		if = {
+			limit = {
+				scope:title = {
+					ekgh_not_old_house = yes
+				}
+				is_morrowind_high_councilor = { CHARACTER = scope:previous_holder }
+			}
+			scope:previous_holder = { save_scope_as = dead_high_councilor }
+			scope:new_holder = {
+				trigger_event = {
+					id = ek_morrowind_hc.0011
+				}
+			}
+		}
+	}
+}
+gh_title_destroyed = {
+	effect = {
+		if = {
+			limit = {
+				scope:landed_title = {
+					ekgh_not_old_house = yes
+				}
+			}
+			situation:grand_council ?= {
+				if = {
+					limit = { situation_top_has_catalyst = catalyst_situation_great_house_destroyed }
+					trigger_situation_catalyst = catalyst_situation_great_house_destroyed
+				}
+			}
+		}
 	}
 }
