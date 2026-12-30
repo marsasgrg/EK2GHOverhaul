@@ -1,0 +1,84 @@
+﻿# house restoration
+restore_house_hlaalu_decision = { #Restore House Hlaalu if destroyed
+	picture = { reference = "gfx/interface/illustrations/decisions/dunmer_council.dds" }
+
+	desc = restore_house_hlaalu_decision_desc
+	selection_tooltip = restore_house_hlaalu_decision_tooltip
+
+	decision_group_type = major
+	is_shown = {
+		always = no
+	}
+}
+
+restore_house_dres_decision = { #Restore House Dres if destroyed
+	picture = { reference = "gfx/interface/illustrations/decisions/dunmer_council.dds" }
+
+	desc = restore_house_dres_decision_desc
+	selection_tooltip = restore_house_dres_decision_tooltip
+
+	decision_group_type = major
+	is_shown = {
+		always = no
+	}
+}
+
+restore_house_telvanni_decision = { #Restore House Telvanni if destroyed
+	picture = { reference = "gfx/interface/illustrations/decisions/dunmer_council.dds" }
+
+	desc = restore_house_telvanni_decision_desc
+	selection_tooltip = restore_house_telvanni_decision_tooltip
+
+	decision_group_type = major
+	is_shown = {
+        always = no
+	}
+}
+
+restore_house_indoril_decision = { #Restore House Indoril if destroyed
+	picture = { reference = "gfx/interface/illustrations/decisions/dunmer_council.dds" }
+
+	desc = restore_house_indoril_decision_desc
+	selection_tooltip = restore_house_indoril_decision_tooltip
+
+	decision_group_type = major
+	is_shown = {
+		always = no
+	}
+}
+
+restore_house_redoran_decision = { #Restore House Redoran if destroyed
+	picture = { reference = "gfx/interface/illustrations/decisions/dunmer_council.dds" }
+
+	desc = restore_house_redoran_decision_desc
+	selection_tooltip = restore_house_redoran_decision_tooltip
+
+	decision_group_type = major
+	is_shown = {
+		always = no
+	}
+
+}
+
+revive_dagoth_culture_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/dunmer_council.dds" }
+
+	desc = revive_dagoth_culture_decision_desc
+	selection_tooltip = revive_dagoth_culture_decision_tooltip
+	decision_group_type = major
+
+
+
+	is_shown = {
+		always = no
+    }
+	effect = {
+		restore_sixth_house_effect = yes
+		revive_dagoth_culture_effect = yes # TODO: split this into new decision for dagoth holders
+		add_to_global_variable_list = {
+			name = unavailable_unique_decisions
+			target = flag:dagoth_culture_revived
+		}
+	}
+
+}
