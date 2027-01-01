@@ -23,3 +23,41 @@ ekgh_not_old_house = {
         this = title:k_dres
     }
 }
+
+ekgh_has_religiously_appropriate_house = {
+    situation:grand_council = {
+        any_in_list = {
+            list = lost_gh_list
+
+            var:associated_faith = root.faith
+        }
+    }
+}
+
+ekgh_has_culturally_appropriate_house = {
+    situation:grand_council = {
+        any_in_list = {
+            list = lost_gh_list
+
+            var:associated_culture = {
+                save_temporary_scope_as = house_culture
+            }
+
+            root.culture = {
+                any_parent_culture_or_above = {# so that you can form houses of ancestor culture too!
+                    this = scope:house_culture
+                }
+            }
+        }
+    }
+}
+
+ekgh_has_dynastically_appropriate_house = {
+    situation:grand_council = {
+        any_in_list = {
+            list = lost_gh_list
+
+            var:associated_dynasty = root.dynasty
+        }
+    }
+}

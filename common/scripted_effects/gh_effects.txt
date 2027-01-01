@@ -47,6 +47,25 @@
                 target = title:k_sadras
             }
         }
+
+        if = {
+            limit = {
+                game_start_date >= 700.1.1
+            }
+            add_to_variable_list = {
+                name = lost_gh_list
+                target = title:k_dagoth
+            }
+        }
+        if = {
+            limit = {
+                game_start_date >= 4255.1.1 # red year +1 (?)
+            }
+            add_to_variable_list = {
+                name = lost_gh_list
+                target = title:k_hlaalu
+            }
+        }
     }
 
     # set great house vars
@@ -109,4 +128,5 @@
             }
         }
     }
+
 }
