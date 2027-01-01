@@ -66,6 +66,11 @@
                 target = title:k_hlaalu
             }
         }
+
+        add_to_variable_list = {
+            name = lost_gh_list
+            target = title:k_veloth
+        }
     }
 
     # set great house vars
